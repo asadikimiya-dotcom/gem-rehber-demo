@@ -1,13 +1,12 @@
 /* Page content of the demo. Colours: look.css tokens; --r1…--r7 are the seven map regions. */
 :root {
-  --r1: color-mix(in srgb, #2d6c64 32%, var(--hp-paper)); --r2: color-mix(in srgb, #3b82f6 32%, var(--hp-paper)); --r3: color-mix(in srgb, #22c55e 32%, var(--hp-paper));
-  --r4: color-mix(in srgb, #f5b301 36%, var(--hp-paper)); --r5: color-mix(in srgb, #14b8a6 36%, var(--hp-paper)); --r6: color-mix(in srgb, #8b8fa3 36%, var(--hp-paper)); --r7: color-mix(in srgb, #f97316 34%, var(--hp-paper));
+  --r1: #f7d4e4; --r2: #d4e5f8; --r3: #d5efd8; --r4: #fbe8bd; --r5: #cdeee5; --r6: #e2d8f4; --r7: #fbd8c4;
 }
 body { margin: 0; line-height: 1.5; }
 h1, h2, h3, p { margin: 0; }
 h1 { font-size: 1.5rem; } h2 { font-size: 1.0625rem; } h3 { font-size: .9375rem; margin-top: 16px; }
 main small, dialog small { color: var(--hp-text2); font-size: .8125rem; }
-:root:root.hp body .hp-sub.d-demo { gap: 8px; font-size: .8125rem; color: var(--hp-text2); }
+:root:root.hp body .hp-sub.d-demo { gap: 8px; font-size: .8125rem; color: var(--hp-bar-muted); }
 .d-demo b { color: var(--hp-on-ai); background: var(--hp-ai-fill); border-radius: 6px; padding: 0 8px; font-size: .75rem; }
 .d-title { margin-bottom: 12px; }
 
